@@ -1,22 +1,48 @@
-# NIST CSF 2.0 Framework Mapping
+
+# NIST Cybersecurity Framework 2.0 Mapping
 
 ## Project Overview
 
-This folder contains the framework mapping documentation for the Northstar University Information Security Governance Project.
+This document maps selected NIST Cybersecurity Framework (CSF) 2.0 subcategories to the cybersecurity needs of Northstar University (NSU), a fictional university based in Accra, Ghana.
 
-## Purpose
+## Mapping Objectives
 
-The purpose is to map the university's identified information security needs and preliminary risks to the six functions of the NIST Cybersecurity Framework (CSF) 2.0.
+- Identify relevant cybersecurity outcomes for the university.
+- Connect NIST CSF 2.0 subcategories to organizational security needs.
+- Document assumed current security conditions.
+- Identify potential security gaps.
+- Recommend actions to improve cybersecurity governance and risk management.
+- Identify evidence required to validate security practices.
 
-## NIST CSF 2.0 Functions
+## Framework Coverage
 
-1. GOVERN
-2. IDENTIFY
-3. PROTECT
-4. DETECT
-5. RESPOND
-6. RECOVER
+The mapping includes selected subcategories from all six NIST CSF 2.0 functions:
 
-## Project Note
+1. GOVERN (GV)
+2. IDENTIFY (ID)
+3. PROTECT (PR)
+4. DETECT (DE)
+5. RESPOND (RS)
+6. RECOVER (RC)
 
-This mapping is based on a fictional university case study. It does not represent verified compliance or an actual security assessment.
+The workbook contains 84 selected mapping records. It is not an exhaustive mapping of every NIST CSF 2.0 subcategory.
+
+## Assessment Approach
+
+The mapping is based on the fictional university scenario and preliminary organizational assessment.
+
+All current scenario statuses are recorded as:
+
+**Assumption – requires validation**
+
+The identified gaps and recommended actions are preliminary and have not been verified through an actual security audit or technical assessment.
+
+## Project Deliverable
+
+- `02_NIST_CSF_2.0_Framework_Mapping.xlsx` — Excel workbook containing the selected NIST CSF 2.0 mappings, university security needs, assumed current status, identified gaps, recommended actions, priorities, and evidence requirements.
+
+## Reference
+
+National Institute of Standards and Technology (NIST). Cybersecurity Framework (CSF) 2.0.
+
+https://www.nist.gov/cyberframework
