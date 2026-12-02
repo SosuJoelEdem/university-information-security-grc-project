@@ -32,11 +32,11 @@ The IT Manager provides technical review and recommendations.
 6. The approval decision and effective date are documented.
 7. The approved policy is communicated to relevant stakeholders.
 
-## Project Deliverable
+## Project Deliverables
 
-- Policy Approval and Authorization Document.
+- `06_Policy_Approval_and_Authorization.docx` — Editable Word document.
+- `06_Policy_Approval_and_Authorization.pdf` — PDF version of the approval and authorization document.
 
 ## Project Status
 
-The approval process is proposed for the fictional university. No actual institutional approval has taken place.
-
+The approval process is proposed for the fictional university. No actual institutional approval or authorization has taken place.
