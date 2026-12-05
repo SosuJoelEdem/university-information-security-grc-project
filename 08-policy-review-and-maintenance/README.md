@@ -14,11 +14,11 @@ The objective is to ensure that the policy remains relevant, effective, and alig
 - Establish procedures for policy revision and approval.
 - Maintain policy review and version control records.
 - Support continuous improvement of information security governance.
-
-## Project Deliverable
+## Project Deliverables
 
 1. Policy Review and Maintenance Plan.
+2. Policy Review Checklist.
 
 ## Project Status
 
-This document presents proposed review and maintenance arrangements. The plan has not been formally approved or implemented.
+These documents present proposed review and maintenance arrangements for the fictional Northstar University. The checklist has not been used to conduct an actual policy review, and neither document has been formally approved or implemented.
