@@ -19,8 +19,12 @@ This phase develops a proposed approach for monitoring information security poli
    - `09_Information_Security_Compliance_Monitoring_Plan.docx`
    - `09_Information_Security_Compliance_Monitoring_Plan.pdf`
 
-2. Compliance Assessment Checklist.
+2. **Compliance Assessment Checklist**
+   - `09_Compliance_Assessment_Checklist.docx`
+   - `09_Compliance_Assessment_Checklist.pdf`
+
 3. Compliance Findings and Corrective Action Register.
+
 4. Continuous Improvement Plan.
 
 ## Project Status
