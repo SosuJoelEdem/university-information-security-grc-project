@@ -23,7 +23,8 @@ This phase develops a proposed approach for monitoring information security poli
    - `09_Compliance_Assessment_Checklist.docx`
    - `09_Compliance_Assessment_Checklist.pdf`
 
-3. Compliance Findings and Corrective Action Register.
+3. **Compliance Findings and Corrective Action Register**
+   - `09_Compliance_Findings_and_Corrective_Action_Register.xlsx`
 
 4. Continuous Improvement Plan.
 
