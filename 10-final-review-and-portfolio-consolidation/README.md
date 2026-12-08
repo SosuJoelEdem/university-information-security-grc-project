@@ -19,6 +19,7 @@ The objective is to ensure that the project documents are consistent, properly o
    - 10_Complete_Project_Documentation_Review.docx
    - 10_Complete_Project_Documentation_Review.pdf
 2. NIST CSF 2.0 Alignment Matrix.
+   -10_NIST_CSF_2.0_Alignment_Matrix.xlsx
 3. Project Limitations and Assumptions Report.
 4. Executive Project Summary.
 
