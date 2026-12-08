@@ -15,8 +15,9 @@ The objective is to ensure that the project documents are consistent, properly o
 - Consolidate the project materials into a professional GitHub portfolio.
 
 ## Planned Project Deliverables
-
-1. Complete Project Documentation Review.
+1. Complete Project Documentation Review
+   - 10_Complete_Project_Documentation_Review.docx
+   - 10_Complete_Project_Documentation_Review.pdf
 2. NIST CSF 2.0 Alignment Matrix.
 3. Project Limitations and Assumptions Report.
 4. Executive Project Summary.
