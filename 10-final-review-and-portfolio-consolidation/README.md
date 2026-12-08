@@ -16,8 +16,6 @@ The objective is to ensure that the project documents are consistent, properly o
 
 ## Planned Deliverables
 
-The following documents and records will be prepared as part of the final project review and portfolio consolidation:
-
 1. **Complete Project Documentation Review**
    - `10_Complete_Project_Documentation_Review.docx`
    - `10_Complete_Project_Documentation_Review.pdf`
@@ -26,7 +24,8 @@ The following documents and records will be prepared as part of the final projec
    - `10_NIST_CSF_2.0_Alignment_Matrix.xlsx`
 
 3. **Project Limitations and Assumptions Report**
-   - To be developed.
+   - `10_Project_Limitations_and_Assumptions_Report.docx`
+   - `10_Project_Limitations_and_Assumptions_Report.pdf`
 
 4. **Executive Project Summary**
    - To be developed.
@@ -38,3 +37,4 @@ This project is a proposed information security governance and policy framework 
 The documents represent proposed policies, processes, and governance arrangements. They have not been officially approved or implemented by a real institution. No actual audit, penetration test, certification, or formal compliance assessment has been conducted.
 
 The final review phase is intended to consolidate the project documentation, assess its alignment with NIST Cybersecurity Framework (CSF) 2.0, and clearly document its assumptions and limitations.
+
