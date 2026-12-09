@@ -28,13 +28,16 @@ The objective is to ensure that the project documents are consistent, properly o
    - `10_Project_Limitations_and_Assumptions_Report.pdf`
 
 4. **Executive Project Summary**
-   - To be developed.
+   - `10_Executive_Project_Summary.docx`
+   - `10_Executive_Project_Summary.pdf`
 
 ## Project Status
 
 This project is a proposed information security governance and policy framework developed for the fictional Northstar University (NSU) in Accra, Ghana.
 
-The documents represent proposed policies, processes, and governance arrangements. They have not been officially approved or implemented by a real institution. No actual audit, penetration test, certification, or formal compliance assessment has been conducted.
+The project demonstrates the application of NIST Cybersecurity Framework (CSF) 2.0 concepts to a university environment through proposed policies, procedures, risk management documentation, governance arrangements, and compliance monitoring activities.
 
-The final review phase is intended to consolidate the project documentation, assess its alignment with NIST Cybersecurity Framework (CSF) 2.0, and clearly document its assumptions and limitations.
+The documents are academic and professional portfolio materials. They have not been officially approved or implemented by a real institution. No actual audit, penetration test, certification, or formal compliance assessment has been conducted.
+
+The final review phase consolidates the project documentation, examines its alignment with NIST CSF 2.0, and documents the project's assumptions and limitations.
 
